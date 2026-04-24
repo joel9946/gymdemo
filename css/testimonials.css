@@ -1,0 +1,138 @@
+#testimonials {
+  background: var(--bg-primary);
+}
+
+.testimonials-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  position: relative;
+  z-index: 10;
+  text-align: center;
+}
+
+.testimonials-carousel {
+  position: relative;
+  height: 400px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  perspective: 1000px;
+  margin-top: 3rem;
+}
+
+.testimonial-card {
+  position: absolute;
+  width: 100%;
+  max-width: 800px;
+  background: var(--glass);
+  border: 1px solid var(--glass-border);
+  backdrop-filter: blur(16px);
+  padding: 4rem;
+  border-radius: 8px;
+  opacity: 0;
+  transform: rotateY(90deg);
+  transition: all 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.testimonial-card.active {
+  opacity: 1;
+  transform: rotateY(0deg);
+  z-index: 5;
+}
+
+.quote-mark {
+  position: absolute;
+  top: -20px;
+  left: 30px;
+  font-family: var(--font-display);
+  font-size: 120px;
+  color: rgba(255, 45, 45, 0.2);
+  line-height: 1;
+}
+
+.review-text {
+  font-size: 1.5rem;
+  font-style: italic;
+  margin-bottom: 2.5rem;
+  position: relative;
+  z-index: 1;
+}
+
+.reviewer-info {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.5rem;
+  text-align: left;
+}
+
+.reviewer-img {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  background: #333; /* Placeholder */
+  border: 2px solid var(--accent-red);
+  box-shadow: 0 0 15px rgba(255, 45, 45, 0.5);
+}
+
+.reviewer-name {
+  font-size: 1.5rem;
+  margin-bottom: 0.2rem;
+}
+
+.reviewer-tier {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.stars {
+  color: var(--accent-gold);
+  margin-top: 5px;
+}
+
+.carousel-nav {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.nav-btn {
+  background: transparent;
+  border: 1px solid var(--glass-border);
+  color: var(--text-primary);
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  font-size: 1.5rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: var(--transition-fast);
+}
+
+.nav-btn:hover {
+  background: var(--accent-red);
+  border-color: var(--accent-red);
+}
+
+.dots {
+  display: flex;
+  gap: 10px;
+}
+
+.dots span {
+  width: 10px;
+  height: 10px;
+  background: var(--glass-border);
+  border-radius: 50%;
+  transition: var(--transition-fast);
+}
+
+.dots span.active {
+  background: var(--accent-red);
+  transform: scale(1.3);
+}

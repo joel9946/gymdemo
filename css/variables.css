@@ -1,0 +1,26 @@
+:root {
+  /* Colors */
+  --bg-primary: #050505;
+  --bg-secondary: #0d0d0d;
+  --accent-red: #FF2D2D;
+  --accent-gold: #FFD700;
+  --text-primary: #FFFFFF;
+  --text-muted: #888888;
+  --glass: rgba(255, 255, 255, 0.04);
+  --glass-border: rgba(255, 255, 255, 0.08);
+
+  /* Typography */
+  --font-display: 'Bebas Neue', sans-serif;
+  --font-body: 'Inter', sans-serif;
+
+  /* Spacing */
+  --space-sm: 1rem;
+  --space-md: 2rem;
+  --space-lg: 4rem;
+  --space-xl: 8rem;
+  
+  /* Transitions */
+  --transition-fast: 0.2s ease;
+  --transition-normal: 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+  --transition-slow: 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+}

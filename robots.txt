@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /assets/models/
+Disallow: /assets/videos/
+
+Sitemap: https://www.newgymtri.com/sitemap.xml
